@@ -4,7 +4,7 @@
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <meta http-equiv="Cache-Control" content="no-cache, must-revalidate"/>
-<meta name="build" content="202612081003"/>
+<meta name="build" content="202612090412"/>
 <title>Nos Points de Vente - Maison Savary</title>
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
 <link rel="icon" type="image/png" sizes="32x32" href="brand/favicon-32.png"/>
@@ -54,7 +54,7 @@ header p{font-size:13px;color:#888;margin-top:2px;}
 </head>
 <body>
 <header>
-<div><div class="brand"><img class="logo" src="brand/logo-noir.png" alt="Maison Savary"><span class="tagline">Points de vente</span></div><p id="count-label">113 points de vente</p></div>
+<div><div class="brand"><img class="logo" src="brand/logo-noir.png" alt="Maison Savary"><span class="tagline">Points de vente</span></div><p id="count-label">115 points de vente</p></div>
 <div class="search-bar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#aaa" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg><input type="text" id="search" placeholder="Rechercher…" oninput="applyFilters()"/></div>
 <div class="filters" id="filter-btns"></div>
 </header>
@@ -62,7 +62,7 @@ header p{font-size:13px;color:#888;margin-top:2px;}
 <div id="sidebar">
 <div class="sidebar-header" id="sidebar-count">—</div>
 <div id="client-list"><div class="empty">Chargement…</div></div>
-<div class="status-bar">Mis à jour le 08/12/2026</div>
+<div class="status-bar">Mis à jour le 09/12/2026</div>
 </div>
 <div class="map-wrap">
 <div id="map"></div>
@@ -180,6 +180,7 @@ const DATA=[
   {name:"Le Comptoir François",secteur:"Epicerie indé",street:"5 Place Rabelais",city:"Meudon",country:"France",address:"Le Comptoir François, 5 Place Rabelais, 92190 Meudon, France",lat:48.8114581,lng:2.2365418,zone:"idf"},
   {name:"Le Panier de la Ferme",secteur:"Epicerie indé",street:"",city:"",country:"",address:"Ferme de la Muette, 78920 Ecquevilly, France",lat:48.9458793,lng:1.9206192,zone:"idf"},
   {name:"Le panier de Caroline",secteur:"Epicerie indé",street:"",city:"",country:"",address:"1 route de Forges, 77930 Chailly-en-Bière, France",lat:48.4669449,lng:2.608877,zone:"idf"},
+  {name:"La Fromagerie Fregier / La Fromagerie PonPon Valence",secteur:"Fromagerie",street:"",city:"",country:"",address:"62 avenue Victor Hugo, 26000 Valence, France",lat:44.9278595,lng:4.8897607,zone:"province"},
   {name:"Apertivus - Bayen",secteur:"Epicerie multi-site",street:"",city:"",country:"",address:"9 rue Bayen, 75017 Paris, France",lat:48.8789191,lng:2.2953866,zone:"paris"},
   {name:"LA FROMAGERIE DE MEUDON",secteur:"Fromagerie",street:"",city:"",country:"",address:"20 rue Marcel Allégot, 92190 Meudon, France",lat:48.8220011,lng:2.2264135,zone:"idf"},
   {name:"Fromagerie Froumai",secteur:"Fromagerie",street:"150 La Canebière",city:"Marseille",country:"France",address:"150 La Canebière, Marseille, France",lat:43.2984521,lng:5.3842118,zone:"province"},
@@ -199,7 +200,8 @@ const DATA=[
   {name:"La Cachette Gourmande",secteur:"PDV Monoproduit",street:"",city:"Beauvais",country:"France",address:"Beauvais, France",lat:49.42953869999999,lng:2.0807123,zone:"province"},
   {name:"Le flamboyant",secteur:"PDV Monoproduit",street:"25 Rue Saint-Louis",city:"Le Touquet-Paris-Plage",country:"France",address:"25 Rue Saint-Louis, 62520 Le Touquet-Paris-Plage, France",lat:50.5234952,lng:1.5838463,zone:"province"},
   {name:"Maison du frais - Eaubonne",secteur:"GMS",street:"101 Route de Saint-Leu",city:"Eaubonne",country:"France",address:"101 Route de Saint-Leu, 95600 Eaubonne, France",lat:48.9993235,lng:2.2648305,zone:"idf"},
-  {name:"Hotel beige",secteur:"Restaurant",street:"12 Rue de Maubeuge",city:"Paris",country:"France",address:"12 Rue de Maubeuge, 75009 Paris",lat:48.8766568,lng:2.3417807,zone:"paris"}
+  {name:"Hotel beige",secteur:"Restaurant",street:"12 Rue de Maubeuge",city:"Paris",country:"France",address:"12 Rue de Maubeuge, 75009 Paris",lat:48.8766568,lng:2.3417807,zone:"paris"},
+  {name:"L'Univers du Fromage",secteur:"Restaurant",street:"16 Rue Chanzy",city:"Paris",country:"France",address:"16 Rue Chanzy, 75011 Paris, France",lat:48.852461,lng:2.3838192,zone:"paris"}
 ];
 let map,markers=[],activeZone="all";
 function makeIcon(c){return L.divIcon({className:"",html:`<div style="width:12px;height:12px;border-radius:50%;background:${c};border:2.5px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.3);"></div>`,iconSize:[12,12],iconAnchor:[6,6]});}
