@@ -212,5 +212,6 @@ function focusClient(i){const c=document.getElementById("client-list")._c[i];doc
 window.addEventListener("load",()=>{map=L.map("map").setView([46.5,2.5],6);L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{attribution:"© OpenStreetMap",maxZoom:19}).addTo(map);const zc={};DATA.forEach(c=>{zc[c.zone]=(zc[c.zone]||0)+1;});const zones=["all",...Object.keys(ZONE_COLORS)];document.getElementById("filter-btns").innerHTML=zones.filter(z=>z==="all"||zc[z]).map(z=>`<button class="filter-btn${z==="all"?" active":""}" onclick="activeZone='${z}';document.querySelectorAll('.filter-btn').forEach(b=>b.classList.remove('active'));this.classList.add('active');applyFilters();">${z==="all"?"Tous ("+DATA.length+")":ZONE_LABELS[z]+" ("+zc[z]+")"}</button>`).join("");applyFilters();setTimeout(()=>map.invalidateSize(),200);});
 window.addEventListener("resize",()=>{if(map)map.invalidateSize();});
 </script>
+<script src="https://savary-hub.paul-5af.workers.dev/tuto.js" data-app="carte" data-public="1" data-tuto="0" data-erreurs="0" defer></script>
 </body>
 </html>
