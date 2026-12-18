@@ -4,7 +4,7 @@
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <meta http-equiv="Cache-Control" content="no-cache, must-revalidate"/>
-<meta name="build" content="202612170421"/>
+<meta name="build" content="202612180412"/>
 <title>Nos Points de Vente - Maison Savary</title>
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
 <link rel="icon" type="image/png" sizes="32x32" href="brand/favicon-32.png"/>
@@ -54,7 +54,7 @@ header p{font-size:13px;color:#888;margin-top:2px;}
 </head>
 <body>
 <header>
-<div><div class="brand"><img class="logo" src="brand/logo-noir.png" alt="Maison Savary"><span class="tagline">Points de vente</span></div><p id="count-label">114 points de vente</p></div>
+<div><div class="brand"><img class="logo" src="brand/logo-noir.png" alt="Maison Savary"><span class="tagline">Points de vente</span></div><p id="count-label">112 points de vente</p></div>
 <div class="search-bar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#aaa" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg><input type="text" id="search" placeholder="Rechercher…" oninput="applyFilters()"/></div>
 <div class="filters" id="filter-btns"></div>
 </header>
@@ -62,7 +62,7 @@ header p{font-size:13px;color:#888;margin-top:2px;}
 <div id="sidebar">
 <div class="sidebar-header" id="sidebar-count">—</div>
 <div id="client-list"><div class="empty">Chargement…</div></div>
-<div class="status-bar">Mis à jour le 17/12/2026</div>
+<div class="status-bar">Mis à jour le 18/12/2026</div>
 </div>
 <div class="map-wrap">
 <div id="map"></div>
@@ -97,7 +97,6 @@ const DATA=[
   {name:"la fourmi verte - Bures-sur-Yvette",secteur:"Epicerie indé",street:"88 Rue Charles de Gaulle",city:"Bures-sur-Yvette",country:"France",address:"88 Rue Charles de Gaulle, 91440 Bures-sur-Yvette, France",lat:48.6966352,lng:2.1552038,zone:"idf"},
   {name:"L'Epicerie",secteur:"Epicerie indé",street:"",city:"",country:"",address:"55 bis rue du Général de Gaulle, 95880 Enghien-les-Bains, France",lat:48.9704062,lng:2.3067224,zone:"idf"},
   {name:"Epic SODIGERMAIN",secteur:"GMS",street:"14 Rue Lobineau",city:"Paris",country:"France",address:"14 Rue Lobineau, 75006 Paris, France",lat:48.8517828,lng:2.3358428,zone:"paris"},
-  {name:"Fromagerie L'affinez",secteur:"Fromagerie",street:"2 Rue du Général Lelong",city:"Montgeron",country:"France",address:"2 Rue du Général Lelong 91230 MONTGERON",lat:48.7012489,lng:2.4663173,zone:"idf"},
   {name:"LIBRE FRUIT MAGNY",secteur:"Cueillette",street:"",city:"",country:"",address:"9 rue Ampère, 95420 Magny-en-Vexin, France",lat:49.145771,lng:1.7856006,zone:"idf"},
   {name:"Marché Frais Orgeval",secteur:"GMS",street:"",city:"",country:"",address:"988 route de Quarante Sous, 78630 Orgeval, France",lat:48.927058,lng:1.986226,zone:"idf"},
   {name:"Epicerie Riondet - JUKE",secteur:"Epicerie indé",street:"3 Rue du Capitaine Ferber",city:"Paris",country:"France",address:"3 Rue du Capitaine Ferber, 75020 Paris, France",lat:48.86501200000001,lng:2.404787,zone:"paris"},
@@ -181,7 +180,6 @@ const DATA=[
   {name:"Le panier de Caroline",secteur:"Epicerie indé",street:"",city:"",country:"",address:"1 route de Forges, 77930 Chailly-en-Bière, France",lat:48.4669449,lng:2.608877,zone:"idf"},
   {name:"La Fromagerie Fregier / La Fromagerie PonPon Valence",secteur:"Fromagerie",street:"",city:"",country:"",address:"62 avenue Victor Hugo, 26000 Valence, France",lat:44.9278595,lng:4.8897607,zone:"province"},
   {name:"Apertivus - Bayen",secteur:"Epicerie multi-site",street:"",city:"",country:"",address:"9 rue Bayen, 75017 Paris, France",lat:48.8789191,lng:2.2953866,zone:"paris"},
-  {name:"LA FROMAGERIE DE MEUDON",secteur:"Fromagerie",street:"",city:"",country:"",address:"20 rue Marcel Allégot, 92190 Meudon, France",lat:48.8220011,lng:2.2264135,zone:"idf"},
   {name:"Fromagerie Froumai",secteur:"Fromagerie",street:"150 La Canebière",city:"Marseille",country:"France",address:"150 La Canebière, Marseille, France",lat:43.2984521,lng:5.3842118,zone:"province"},
   {name:"sas GASTON ( JOSETTE)",secteur:"Coffee shop",street:"73 Rue Montorgueil",city:"Paris",country:"France",address:"73 Rue Montorgueil, 75002 Paris, France",lat:48.8663247,lng:2.3469966,zone:"paris"},
   {name:"Vita street",secteur:"PDV Monoproduit",street:"",city:"",country:"",address:"7 Rue des Manneliers, 59800 Lille, France",lat:50.6369017,lng:3.064389,zone:"province"},
