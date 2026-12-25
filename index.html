@@ -4,7 +4,7 @@
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <meta http-equiv="Cache-Control" content="no-cache, must-revalidate"/>
-<meta name="build" content="202612240421"/>
+<meta name="build" content="202612250412"/>
 <title>Nos Points de Vente - Maison Savary</title>
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
 <link rel="icon" type="image/png" sizes="32x32" href="brand/favicon-32.png"/>
@@ -54,7 +54,7 @@ header p{font-size:13px;color:#888;margin-top:2px;}
 </head>
 <body>
 <header>
-<div><div class="brand"><img class="logo" src="brand/logo-noir.png" alt="Maison Savary"><span class="tagline">Points de vente</span></div><p id="count-label">109 points de vente</p></div>
+<div><div class="brand"><img class="logo" src="brand/logo-noir.png" alt="Maison Savary"><span class="tagline">Points de vente</span></div><p id="count-label">108 points de vente</p></div>
 <div class="search-bar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#aaa" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg><input type="text" id="search" placeholder="Rechercher…" oninput="applyFilters()"/></div>
 <div class="filters" id="filter-btns"></div>
 </header>
@@ -62,7 +62,7 @@ header p{font-size:13px;color:#888;margin-top:2px;}
 <div id="sidebar">
 <div class="sidebar-header" id="sidebar-count">—</div>
 <div id="client-list"><div class="empty">Chargement…</div></div>
-<div class="status-bar">Mis à jour le 24/12/2026</div>
+<div class="status-bar">Mis à jour le 25/12/2026</div>
 </div>
 <div class="map-wrap">
 <div id="map"></div>
@@ -191,7 +191,6 @@ const DATA=[
   {name:"Arsene et compagnie - VRAC & BOC",secteur:"Epicerie indé",street:"",city:"",country:"",address:"7 rue du Docteur Bauer, 93400 Saint-Ouen-sur-Seine, France",lat:48.9125013,lng:2.3357085,zone:"idf"},
   {name:"Patisserie des gourmets",secteur:"Boulangerie",street:"",city:"",country:"",address:"9 rue de Chartres, 91410 Dourdan, France",lat:48.5297218,lng:2.0118667,zone:"idf"},
   {name:"L'épicerie jaune",secteur:"Epicerie indé",street:"",city:"",country:"",address:"7 bis Rue Paré, 44000 Nantes, France",lat:47.2163333,lng:-1.5597794,zone:"province"},
-  {name:"La Cachette Gourmande",secteur:"PDV Monoproduit",street:"",city:"Beauvais",country:"France",address:"Beauvais, France",lat:49.42953869999999,lng:2.0807123,zone:"province"},
   {name:"Le flamboyant",secteur:"PDV Monoproduit",street:"25 Rue Saint-Louis",city:"Le Touquet-Paris-Plage",country:"France",address:"25 Rue Saint-Louis, 62520 Le Touquet-Paris-Plage, France",lat:50.5234952,lng:1.5838463,zone:"province"},
   {name:"Maison du frais - Eaubonne",secteur:"GMS",street:"101 Route de Saint-Leu",city:"Eaubonne",country:"France",address:"101 Route de Saint-Leu, 95600 Eaubonne, France",lat:48.9993235,lng:2.2648305,zone:"idf"},
   {name:"Hotel beige",secteur:"Hôtel",street:"12 Rue de Maubeuge",city:"Paris",country:"France",address:"12 Rue de Maubeuge, 75009 Paris",lat:48.8766568,lng:2.3417807,zone:"paris"},
