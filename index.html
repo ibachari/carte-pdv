@@ -4,7 +4,7 @@
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <meta http-equiv="Cache-Control" content="no-cache, must-revalidate"/>
-<meta name="build" content="202612250421"/>
+<meta name="build" content="202612260412"/>
 <title>Nos Points de Vente - Maison Savary</title>
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
 <link rel="icon" type="image/png" sizes="32x32" href="brand/favicon-32.png"/>
@@ -54,7 +54,7 @@ header p{font-size:13px;color:#888;margin-top:2px;}
 </head>
 <body>
 <header>
-<div><div class="brand"><img class="logo" src="brand/logo-noir.png" alt="Maison Savary"><span class="tagline">Points de vente</span></div><p id="count-label">108 points de vente</p></div>
+<div><div class="brand"><img class="logo" src="brand/logo-noir.png" alt="Maison Savary"><span class="tagline">Points de vente</span></div><p id="count-label">107 points de vente</p></div>
 <div class="search-bar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#aaa" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg><input type="text" id="search" placeholder="Rechercher…" oninput="applyFilters()"/></div>
 <div class="filters" id="filter-btns"></div>
 </header>
@@ -62,7 +62,7 @@ header p{font-size:13px;color:#888;margin-top:2px;}
 <div id="sidebar">
 <div class="sidebar-header" id="sidebar-count">—</div>
 <div id="client-list"><div class="empty">Chargement…</div></div>
-<div class="status-bar">Mis à jour le 25/12/2026</div>
+<div class="status-bar">Mis à jour le 26/12/2026</div>
 </div>
 <div class="map-wrap">
 <div id="map"></div>
@@ -89,7 +89,6 @@ function locateMe(){const btn=document.getElementById("locate-btn");if(window.is
 const DATA=[
   {name:"From' Garches",secteur:"Fromagerie",street:"",city:"",country:"",address:"116 Grande Rue, 92380 Garches, France",lat:48.8436647,lng:2.1848742,zone:"idf"},
   {name:"Maison Clément",secteur:"Epicerie indé",street:"Place des Halles",city:"Tours",country:"France",address:"Place des Halles, Tours, France",lat:47.3926527,lng:0.6796449,zone:"province"},
-  {name:"Berrie Family",secteur:"Epicerie indé",street:"62 Rue de la Sablière",city:"Asnières-sur-Seine",country:"France",address:"62 Rue de la Sablière, 92600 Asnières-sur-Seine, France",lat:48.9063691,lng:2.2688542,zone:"idf"},
   {name:"Sarl Didière",secteur:"Fromagerie",street:"Rue du Marché",city:"Royan",country:"France",address:"Marché Central de Royan, Rue du Marché, Royan, France",lat:45.6276659,lng:-1.031295,zone:"province"},
   {name:"GO GO KIWI",secteur:"Epicerie indé",street:"16 Avenue de Laumière",city:"Paris",country:"France",address:"16 Avenue de Laumière, Paris, France",lat:48.8838923,lng:2.3807968,zone:"paris"},
   {name:"Le Cri du Radis Chamant",secteur:"Epicerie indé",street:"",city:"",country:"",address:"18 avenue du Poteau, 60300 Chamant, France",lat:49.2206261,lng:2.5927245,zone:"province"},
